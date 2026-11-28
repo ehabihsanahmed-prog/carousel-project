@@ -1,3 +1,87 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f4f3ef"><meta name="description" content="A curated collection of videos worth watching."><title>Carousel — Watch something good</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css"><script src="renderer.js" defer></script></head>
-<body><div class="shell"><header><a class="brand" href="#">◉ carousel</a><span>A little something to watch</span><a href="#collection">Explore ↘</a></header><main><section class="hero"><div><p class="eyebrow">— YOUR NEXT FAVORITE VIDEO</p><h1>Good things<br>come <em>around.</em></h1><p class="intro">A small collection of videos worth your time. Pick a card, press play, and enjoy the ride.</p><a class="button" href="#collection">Take a look ↓</a></div><div class="art" aria-hidden="true"><div class="orbit"></div><div class="disc"><b>C</b></div><span class="spark">✳</span><small>PRESS<br>PLAY</small></div><span class="index">01 / 03</span></section><section id="collection" class="collection"><div class="heading"><div><p class="eyebrow">— THE LINEUP</p><h2>On the <em>playlist.</em></h2></div><small>03 VIDEOS ↗</small></div><div class="grid"><article><a class="thumb one" href="https://www.youtube.com/" target="_blank" rel="noopener"><i>01</i><b>◒</b><span>▶</span><small>FEATURED</small></a><div class="meta"><span>INSPIRATION</span><span>4:28</span></div><h3>A fresh perspective</h3><p>A little reminder to see the everyday differently.</p><a class="watch" href="https://www.youtube.com/" target="_blank" rel="noopener">Watch now ↗</a></article><article><a class="thumb two" href="https://www.youtube.com/" target="_blank" rel="noopener"><i>02</i><b>✳</b><span>▶</span><small>GOOD ENERGY</small></a><div class="meta"><span>CREATIVITY</span><span>6:12</span></div><h3>Make room for ideas</h3><p>Creative sparks, small experiments, big possibilities.</p><a class="watch" href="https://www.youtube.com/" target="_blank" rel="noopener">Watch now ↗</a></article><article><a class="thumb three" href="https://www.youtube.com/" target="_blank" rel="noopener"><i>03</i><b>〰</b><span>▶</span><small>TAKE A MOMENT</small></a><div class="meta"><span>SLOW LIVING</span><span>3:54</span></div><h3>Take the scenic route</h3><p>Slow down, look around, and find your own rhythm.</p><a class="watch" href="https://www.youtube.com/" target="_blank" rel="noopener">Watch now ↗</a></article></div></section></main><footer><a class="brand" href="#">◉ carousel</a><span>Made for curious minds.</span><span>© <b id="year"></b> CAROUSEL</span></footer></div></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090911">
+  <meta name="description" content="Ehab's personal video destination. Watch, explore, and discover.">
+  <title>Ehab | YouTube Hub</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="renderer.js" defer></script>
+</head>
+<body>
+  <div class="site-shell" id="home">
+    <header class="topbar">
+      <a class="wordmark" href="#home">EHAB<span>.</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#home">Home</a>
+        <a href="#featured">Featured</a>
+        <a href="#videos">Videos</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <p class="eyebrow">WELCOME TO MY WORLD</p>
+        <h1 id="hero-title">Watch. Explore. <span>Discover.</span></h1>
+        <p class="hero-copy">Your personal video destination. Explore, discover and enjoy.</p>
+        <a class="primary-button" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">Explore YouTube <span aria-hidden="true">→</span></a>
+      </section>
+
+      <section class="featured-section" id="featured" aria-labelledby="featured-title">
+        <h2 id="featured-title" class="section-title">Featured Content</h2>
+        <a class="feature-banner" href="#videos">
+          <span class="feature-number" aria-hidden="true">01</span>
+          <span class="feature-kicker">FEATURED COLLECTION</span>
+          <span class="feature-title">Explore the Unknown</span>
+          <span class="feature-description">Discover interesting videos and fresh ideas.</span>
+        </a>
+      </section>
+
+      <section class="videos-section" id="videos" aria-labelledby="videos-title">
+        <h2 id="videos-title" class="section-title">Popular Videos</h2>
+        <div class="video-grid">
+          <article class="video-card">
+            <a class="video-art art-purple" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Watch featured video one">
+              <span class="play-icon" aria-hidden="true">▶</span>
+            </a>
+            <div class="video-info">
+              <p class="category">ENTERTAINMENT</p>
+              <h3>Featured Video One</h3>
+              <p class="video-description">Discover exciting content and entertainment.</p>
+              <a class="watch-link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">WATCH VIDEO <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="video-card">
+            <a class="video-art art-pink" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Watch featured video two">
+              <span class="play-icon" aria-hidden="true">▶</span>
+            </a>
+            <div class="video-info">
+              <p class="category">TECHNOLOGY</p>
+              <h3>Featured Video Two</h3>
+              <p class="video-description">Explore technology and creative ideas.</p>
+              <a class="watch-link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">WATCH VIDEO <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+          <article class="video-card">
+            <a class="video-art art-cyan" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="Watch featured video three">
+              <span class="play-icon" aria-hidden="true">▶</span>
+            </a>
+            <div class="video-info">
+              <p class="category">EDUCATION</p>
+              <h3>Featured Video Three</h3>
+              <p class="video-description">Learn something interesting and new.</p>
+              <a class="watch-link" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">WATCH VIDEO <span aria-hidden="true">→</span></a>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">© <span id="year"></span> <strong>Ehab</strong>. All Rights Reserved.</footer>
+  </div>
+</body>
+</html>
